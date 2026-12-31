@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CIN and LLPIN checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="panel">
+    <button id="theme" class="quiet" type="button">Light / Dark</button>
+    <h1>CIN &amp; LLPIN checker</h1>
+    <p class="lead">Check one number, or many at once.</p>
+
+    <div class="examples">
+      <span>Examples (tap to try):</span>
+      <button type="button" data-example="L17110MH1973PLC019786"><b>Company</b> L17110MH1973PLC019786</button>
+      <button type="button" data-example="AAA-1234"><b>LLP</b> AAA-1234</button>
+    </div>
+
+    <label for="input" class="sr">CIN or LLPIN numbers</label>
+    <p class="tip">One number per line. Press <kbd>Enter</kbd> to add another.</p>
+    <textarea id="input" rows="5" spellcheck="false" autocapitalize="characters" placeholder="Type or paste here"></textarea>
+    <div class="actions">
+      <button id="check" type="button">Check</button>
+      <button id="clear" class="quiet" type="button">Clear</button>
+    </div>
+    <p class="note">This is only a format checker. It does not check whether the industry code or registration number is real, or whether the business exists.</p>
+
+    </div>
+    <div class="output" id="output">
+      <p id="message" role="status"></p>
+      <p id="empty">Your results will appear here.</p>
+      <section id="results" aria-label="Results"></section>
+    </div>
+  </main>
+  <script src="checker.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
