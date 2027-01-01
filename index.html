@@ -27,6 +27,16 @@
       <button id="clear" class="quiet" type="button">Clear</button>
     </div>
     <p class="note">This is only a format checker. It does not check whether the industry code or registration number is real, or whether the business exists.</p>
+    <details class="limits">
+      <summary>Valid format does not mean it exists</summary>
+      <ul>
+        <li><b>Industry code (5 digits):</b> any 5 digits pass. It is not matched against an industry list.</li>
+        <li><b>Registration number (6 digits):</b> any number except 000000 passes. It is not looked up.</li>
+        <li><b>State and year:</b> checked against known state codes and a year range, but that does not prove the company was registered there or then.</li>
+        <li><b>LLPIN:</b> any 3 letters, a hyphen and 4 digits pass.</li>
+      </ul>
+      <p>So a made-up number can still show as valid. To confirm a business exists, check official MCA records.</p>
+    </details>
 
     </div>
     <div class="output" id="output">
