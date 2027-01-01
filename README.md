@@ -1,5 +1,7 @@
 # CIN and LLPIN checker
 
+check here: https://kavya06joshi.github.io/Cin-checker/
+
 Paste CINs and LLPINs, one per line, and see what each one says. It checks the format only; it does not confirm that a business exists.
 
 - `checker.js`: the rules (no page code)
