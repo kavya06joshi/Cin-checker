@@ -1,42 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CIN and LLPIN checker</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <main>
     <div class="panel">
-    <button id="theme" class="quiet" type="button">Light / Dark</button>
-    <h1>CIN &amp; LLPIN checker</h1>
-    <p class="lead">Check one number, or many at once.</p>
+      <button id="theme" class="quiet" type="button">Light / Dark</button>
+      <h1>CIN &amp; LLPIN checker</h1>
+      <p class="lead">Check one number, or many at once.</p>
 
-    <div class="examples">
-      <span>Examples (tap to try):</span>
-      <button type="button" data-example="L17110MH1973PLC019786"><b>Company</b> L17110MH1973PLC019786</button>
-      <button type="button" data-example="AAA-1234"><b>LLP</b> AAA-1234</button>
-    </div>
+      <div class="examples">
+        <span>Examples (tap to try):</span>
+        <button type="button" data-example="L17110MH1973PLC019786"><b>Company</b> L17110MH1973PLC019786</button>
+        <button type="button" data-example="AAA-1234"><b>LLP</b> AAA-1234</button>
+      </div>
 
-    <label for="input" class="sr">CIN or LLPIN numbers</label>
-    <p class="tip">One number per line. Press <kbd>Enter</kbd> to add another.</p>
-    <textarea id="input" rows="5" spellcheck="false" autocapitalize="characters" placeholder="Type or paste here"></textarea>
-    <div class="actions">
-      <button id="check" type="button">Check</button>
-      <button id="clear" class="quiet" type="button">Clear</button>
-    </div>
-    <p class="note">This is only a format checker. It does not check whether the industry code or registration number is real, or whether the business exists.</p>
-    <details class="limits">
-      <summary>Valid format does not mean it exists</summary>
-      <ul>
-        <li><b>Industry code (5 digits):</b> any 5 digits pass. It is not matched against an industry list.</li>
-        <li><b>Registration number (6 digits):</b> any number except 000000 passes. It is not looked up.</li>
-        <li><b>State and year:</b> checked against known state codes and a year range, but that does not prove the company was registered there or then.</li>
-        <li><b>LLPIN:</b> any 3 letters, a hyphen and 4 digits pass.</li>
-      </ul>
-      <p>So a made-up number can still show as valid. To confirm a business exists, check official MCA records.</p>
-    </details>
+      <label for="input" class="sr">CIN or LLPIN numbers</label>
+      <p class="tip">One number per line. Press <kbd>Enter</kbd> to add another.</p>
+      <textarea id="input" rows="5" spellcheck="false" autocapitalize="characters"
+        placeholder="Type or paste here"></textarea>
+      <div class="actions">
+        <button id="check" type="button">Check</button>
+        <button id="clear" class="quiet" type="button">Clear</button>
+      </div>
+      <p class="note">This is only a format checker. It does not check whether the industry code or registration number
+        is real, or whether the business exists.</p>
+      <details class="limits">
+        <summary>Number formats and company types</summary>
+        <p><b>1. Company (CIN):</b> 21 characters<br>
+          L/U + industry (5) + state (2) + year (4) + type (3) + registration (6)</p>
+        <p><b>2. LLP (LLPIN):</b> 3 letters, a hyphen, 4 digits</p>
+        <p><b>Company type: characters 13–15 of a CIN</b></p>
+        <ul>
+          <li><b>PTC</b>: Private limited</li>
+          <li><b>PLC</b>: Public limited</li>
+          <li><b>OPC</b>: One-person company (single owner)</li>
+          <li><b>FTC</b>: Foreign company's subsidiary (private)</li>
+          <li><b>FLC</b>: Financial lease company (public)</li>
+          <li><b>GOI</b>: Government of India company</li>
+          <li><b>SGC</b>: State Government company</li>
+          <li><b>NPL</b>: Not-for-profit company</li>
+          <li><b>GAP / GAT</b>: General association (public / private)</li>
+          <li><b>ULL / ULT</b>: Unlimited liability (public / private)</li>
+        </ul>
+      </details>
+      <details class="limits">
+        <summary>Valid format does not mean it exists</summary>
+        <ul>
+          <li><b>Industry code (5 digits):</b> any 5 digits pass. It is not matched against an industry list.</li>
+          <li><b>Registration number (6 digits):</b> any number except 000000 passes. It is not looked up.</li>
+          <li><b>State and year:</b> checked against known state codes and a year range, but that does not prove the
+            company was registered there or then.</li>
+          <li><b>LLPIN:</b> any 3 letters, a hyphen and 4 digits pass.</li>
+        </ul>
+        <p>So a made-up number can still show as valid. To confirm a business exists, check official MCA records.</p>
+      </details>
 
     </div>
     <div class="output" id="output">
@@ -48,4 +72,5 @@
   <script src="checker.js"></script>
   <script src="app.js"></script>
 </body>
+
 </html>

@@ -625,4 +625,53 @@ The 14 test inputs still pass. I didn't take a new screenshot, so open the box o
 
 After replacing the files on GitHub, wait a few minutes, refresh the live link, and **then record your video**, so it shows the final page.
 
+## User:
+
+> 1/1/2027 23:13:32
+
+hey now add info about type of companies private foreign wiht its format in name so i just give its idea in index page in start first gave idea bout two type of formats and then gave idea about type of companies in cin type format that foreign or private single owner like plc in index page only
+
+## Assistant:
+
+> 1/1/2027 23:13:40
+
+> Adding the company type codes to the left panel.
+>
+> - Adding the company type codes to the left panel.
+> - Ran a command
+> - Shared files
+> - **Done**
+
+I added a box near the top of the page, above the examples, titled **"Number formats and company types"**. Tap it to open.
+
+It shows the **two formats** first (CIN and LLPIN), then the **company type codes** with their names.
+
+**Copy only `index.html`.** It already includes the earlier information box, and `style.css` doesn't change this time.
+
+One correction for your video: **PLC is not single owner.** PLC means public limited company. The single-owner type is **OPC** (one-person company).
+
+Open the box once on your phone after uploading. I'd stop adding information after this, so the page stays simple, and then record your video.
+
+## User:
+
+> 1/1/2027 23:15:05
+
+bring that below this is only a format checker and above valid formta does not mean
+
+## Assistant:
+
+> 1/1/2027 23:15:11
+
+> - Ran a command
+> - Shared files
+> - **Done**
+
+I moved it. The order on the left is now:
+
+1. "This is only a format checker…"
+2. **Number formats and company types**
+3. **Valid format does not mean it exists**
+
+Replace only **`index.html`** on GitHub, wait a few minutes, refresh the live link, and check that both boxes open.
+
 Powered by Claude Exporter (https://www.ai-chat-exporter.net)
